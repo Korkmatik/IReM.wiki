@@ -32,12 +32,6 @@
 Hier werden alle Kriterien beschreiben, die das Produkt können muss,
 damit es für den vorgegebenen Einsatzzweck verwendet werden kann.
 
-#### Mitarbeiter
-[...snip...]
-
-#### System
-[...snip...]
-
 ## Wunschkriterien
 Hier werden alle Kriterien beschrieben, die das Produkt können sollte,
 um die Wünsche an das zu entwickelnde Produkt so gut wie möglich zu erfüllen.
@@ -64,9 +58,9 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
 
 ## Detailbeschreibung Use-Cases
 
-# /UC01.1/ Case erstellen
+## /UC01.1/ Case erstellen
 
-## Übersicht
+### Übersicht
 
   |||
  ---------------|---------------------------------------------------------------
@@ -77,7 +71,7 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
   Auslöser      | Funktion "Create Case" ausgewählt
   ------------------------------------------------------------------------------
 
-## Detailbeschreibung
+### Detailbeschreibung
 
 **Kurzbeschreibung**: Ein Incident Owner kann ein Case erstellen und Basis Einstellungen während des Erstellungsvorgangs einstellen.
 
@@ -105,9 +99,9 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
 **Änderungshistorie**
 * 24.04.2021; Korkmatik; Use Case angelegt
 
-# /UC01.2/ Case löschen
+## /UC01.2/ Case löschen
 
-## Übersicht
+### Übersicht
 
   |||
  ---------------|---------------------------------------------------------------
@@ -118,7 +112,7 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
   Auslöser      | Funktion "Delete Case" ausgewählt
   ------------------------------------------------------------------------------
 
-## Detailbeschreibung
+### Detailbeschreibung
 
 **Kurzbeschreibung**: Ein Incident Owner kann ein bereits erstelltes Case wieder löschen
 
@@ -144,9 +138,9 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
 **Änderungshistorie**
 * 24.04.2021; Korkmatik; Use Case angelegt
 
-# /UC01.3/ Case bearbeiten
+## /UC01.3/ Case bearbeiten
 
-## Übersicht
+### Übersicht
 
   |||
  ---------------|---------------------------------------------------------------
@@ -157,7 +151,7 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
   Auslöser      | Funktion "Settings" ausgewählt
   ------------------------------------------------------------------------------
 
-## Detailbeschreibung
+### Detailbeschreibung
 
 **Kurzbeschreibung**: Ein Incident Owner kann Einstellungen eines bereits erstellten Cases wieder ändern.
 
@@ -183,9 +177,9 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
 **Änderungshistorie**
 * 24.04.2021; Korkmatik; Use Case angelegt
 
-# /UC01.4/ Cases anzeigen
+## /UC01.4/ Cases anzeigen
 
-## Übersicht
+### Übersicht
 
   |||
  ---------------|---------------------------------------------------------------
@@ -196,7 +190,7 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
   Auslöser      | Funktion "Show Home Page" ausgewählt
   ------------------------------------------------------------------------------
 
-## Detailbeschreibung
+### Detailbeschreibung
 
 **Kurzbeschreibung**: Ein Nutzer kann auf seiner Home Page sehen, zu welchen Cases er zugeteilt wurde.
 
